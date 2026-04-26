@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor temp/log files
+*.swp
+*.swo
+*~
+.nvimlog
+
+# Runtime/log files
+*.log
